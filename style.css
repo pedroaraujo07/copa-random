@@ -1,1 +1,16 @@
 @charset "UTF-8";
+
+:root {
+    --fundo1: #0B132B;
+    --fundo2: #1C2541;
+    --destaque: #FFD700;
+    --texto2: #BFC7D5;
+}
+
+body {
+    background-color: var(--fundo1);
+}
+
+h1 {
+    color: var(--destaque);
+}
